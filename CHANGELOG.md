@@ -1,5 +1,24 @@
 # Changelog
 
+## [0.6.3](https://github.com/FantasticDevHQ/convex-cf-email-service/compare/v0.6.2...v0.6.3) (2026-12-12)
+
+
+### Documentation
+
+* **community:** adopt organization community health defaults ([#32](https://github.com/FantasticDevHQ/convex-cf-email-service/issues/32)) ([dd1390e](https://github.com/FantasticDevHQ/convex-cf-email-service/commit/dd1390eb7f561491dfab690b252555aa754964a2))
+
+
+### Continuous Integration
+
+* **release:** OSS-43 make release PRs meet the PR standard ([#35](https://github.com/FantasticDevHQ/convex-cf-email-service/issues/35)) ([a0adf5a](https://github.com/FantasticDevHQ/convex-cf-email-service/commit/a0adf5af2a3a5aeeaa31a7d132e91c13a0f0e1f7))
+* **security:** OSS-78 harden contributor workflow ownership ([#38](https://github.com/FantasticDevHQ/convex-cf-email-service/issues/38)) ([ea3ea26](https://github.com/FantasticDevHQ/convex-cf-email-service/commit/ea3ea26280a57917793e180f449decb246004464))
+* **security:** OSS-87 validate metadata from protected default code ([#39](https://github.com/FantasticDevHQ/convex-cf-email-service/issues/39)) ([ffcc675](https://github.com/FantasticDevHQ/convex-cf-email-service/commit/ffcc6756861a825ac48234da9fac5f6712c951d1))
+* **security:** OSS-98 isolate release App credentials ([#40](https://github.com/FantasticDevHQ/convex-cf-email-service/issues/40)) ([17106d7](https://github.com/FantasticDevHQ/convex-cf-email-service/commit/17106d7c2d13959d22badb3e13238a1ef51641ad))
+* **standards:** add the issue standard workflow ([#34](https://github.com/FantasticDevHQ/convex-cf-email-service/issues/34)) ([6f11613](https://github.com/FantasticDevHQ/convex-cf-email-service/commit/6f11613a12e3e95090c4c91ead42f4c03d1bc135))
+* **standards:** add the PR standard re-run workflow ([#36](https://github.com/FantasticDevHQ/convex-cf-email-service/issues/36)) ([f79a2b5](https://github.com/FantasticDevHQ/convex-cf-email-service/commit/f79a2b5ed271d6d8f4669ad623ac205eff2c0fba))
+* **standards:** inherit pull request ticket linkage (OSS-55) ([e764388](https://github.com/FantasticDevHQ/convex-cf-email-service/commit/e76438809ece7d197c43ecdf82499579b90b7437))
+* **standards:** OSS-55 inherit ticket linkage from the pull request ([#37](https://github.com/FantasticDevHQ/convex-cf-email-service/issues/37)) ([e764388](https://github.com/FantasticDevHQ/convex-cf-email-service/commit/e76438809ece7d197c43ecdf82499579b90b7437))
+
 ## [0.6.2](https://github.com/FantasticDevHQ/convex-cf-email-service/compare/v0.6.1...v0.6.2) (2026-11-01)
 
 
