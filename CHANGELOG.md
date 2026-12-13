@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.6.4](https://github.com/FantasticDevHQ/convex-cf-email-service/compare/v0.6.3...v0.6.4) (2026-12-13)
+
+
+### Continuous Integration
+
+* **security:** OSS-106 add read-only release credential verification ([#41](https://github.com/FantasticDevHQ/convex-cf-email-service/issues/41)) ([937f6a1](https://github.com/FantasticDevHQ/convex-cf-email-service/commit/937f6a1f1b0d3f851ea140c4155a6568b599cc3a))
+
 ## [0.6.3](https://github.com/FantasticDevHQ/convex-cf-email-service/compare/v0.6.2...v0.6.3) (2026-12-12)
 
 
