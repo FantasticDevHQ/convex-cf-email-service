@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.6.5](https://github.com/FantasticDevHQ/convex-cf-email-service/compare/v0.6.4...v0.6.5) (2026-12-25)
+
+
+### Continuous Integration
+
+* **runners:** switch public OSS workflows to ubuntu-24.04 and add CI guardrails ([#43](https://github.com/FantasticDevHQ/convex-cf-email-service/issues/43)) ([426a66a](https://github.com/FantasticDevHQ/convex-cf-email-service/commit/426a66ac3235553f0c911c57646a6d38b9c66594))
+
 ## [0.6.4](https://github.com/FantasticDevHQ/convex-cf-email-service/compare/v0.6.3...v0.6.4) (2026-12-13)
 
 
