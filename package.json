@@ -92,11 +92,11 @@
   },
   "packageManager": "pnpm@11.18.0",
   "dependencies": {
-    "@noble/hashes": "2.4.0"
+    "@noble/hashes": "2.5.1"
   },
   "devDependencies": {
     "@types/node": "24.13.6",
-    "convex": "1.46.0",
+    "convex": "1.52.0",
     "convex-test": "0.0.60",
     "prettier": "3.9.9",
     "typescript": "6.0.3",
