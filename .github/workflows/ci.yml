@@ -12,8 +12,8 @@ concurrency:
 jobs:
   check:
     name: Package checks
-    runs-on: ubicloud-standard-2-ubuntu-2404
-    timeout-minutes: 20
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -27,8 +27,8 @@ jobs:
       - run: pnpm run check
   clean-consumer:
     name: Independent consumer
-    runs-on: ubicloud-standard-2-ubuntu-2404
-    timeout-minutes: 20
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -44,7 +44,7 @@ jobs:
     name: Repository quality gates
     needs: [check, clean-consumer]
     if: always()
-    runs-on: ubicloud-standard-2-ubuntu-2404
+    runs-on: ubuntu-24.04
     timeout-minutes: 5
     steps:
       - name: Require every repository quality check
