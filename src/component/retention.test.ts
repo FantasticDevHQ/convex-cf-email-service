@@ -132,7 +132,8 @@ test("safe retries retain content until a terminal outcome", async () => {
   expect((await t.run((ctx) => ctx.db.get("emails", id)))?.payload?.text).toBe(
     "Private code",
   );
-  vi.setSystemTime(Date.now() + 1000);
+  // convex-test advances its transaction clock past each commit, so step beyond the 1s backoff.
+  vi.setSystemTime(Date.now() + 1100);
   expect(await t.mutation(anyApi.email.claim, { id })).not.toBeNull();
   await t.mutation(anyApi.email.complete, {
     id,

@@ -100,7 +100,8 @@ test("safe not-sent retries are bounded; provider acceptance is never resubmitte
   const rejected = { kind: "not_sent", retryable: true, code: "rate_limited" };
   await t.mutation(anyApi.email.complete, { id, attempt: 1, result: rejected });
   expect(await t.mutation(anyApi.email.claim, { id })).toBeNull();
-  vi.setSystemTime(Date.now() + 1000);
+  // convex-test advances its transaction clock past each commit, so step beyond the 1s backoff.
+  vi.setSystemTime(Date.now() + 1100);
   expect(await t.mutation(anyApi.email.claim, { id })).not.toBeNull();
   await t.mutation(anyApi.email.complete, { id, attempt: 2, result: rejected });
   expect(await t.query(anyApi.email.status, { id })).toMatchObject({
