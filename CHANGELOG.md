@@ -1,5 +1,18 @@
 # Changelog
 
+## [0.6.6](https://github.com/FantasticDevHQ/convex-cf-email-service/compare/v0.6.5...v0.6.6) (2026-12-28)
+
+
+### Maintenance
+
+* **deps:** bump the development-dependencies group across 1 directory with 7 updates ([#47](https://github.com/FantasticDevHQ/convex-cf-email-service/issues/47)) ([40013e5](https://github.com/FantasticDevHQ/convex-cf-email-service/commit/40013e51324684b4850c871b001137c8daf6604f))
+* **deps:** bump the production-dependencies group across 1 directory with 2 updates ([#46](https://github.com/FantasticDevHQ/convex-cf-email-service/issues/46)) ([230b5aa](https://github.com/FantasticDevHQ/convex-cf-email-service/commit/230b5aac845deb7bc0bfa06312bea3a89a9f8c74))
+
+
+### Continuous Integration
+
+* **deps:** bump the github-actions group with 4 updates ([#45](https://github.com/FantasticDevHQ/convex-cf-email-service/issues/45)) ([0414bf7](https://github.com/FantasticDevHQ/convex-cf-email-service/commit/0414bf785597be75c45e66e51ba1d61e4bfe1fcc))
+
 ## [0.6.5](https://github.com/FantasticDevHQ/convex-cf-email-service/compare/v0.6.4...v0.6.5) (2026-12-25)
 
 
